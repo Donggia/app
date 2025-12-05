@@ -1,0 +1,3 @@
+LogID,EntityType,EntityID,Action,User,Timestamp,Details
+LOG-001,Customer,CUST-001,Created,Phuong,2024-01-05,Tạo khách hàng mới
+LOG-002,Project,PRJ-2024-01,Updated,Long,2024-02-10,Cập nhật mô tả dự án

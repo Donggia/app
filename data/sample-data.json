@@ -1,0 +1,65 @@
+{
+  "Customers": [
+    {
+      "CustomerID": "CUST-001",
+      "Name": "Nguyen Van A",
+      "Company": "Công ty Ánh Dương",
+      "Email": "a.nguyen@example.com",
+      "Phone": "+84 912 111 222",
+      "Segment": "Enterprise",
+      "Status": "Active",
+      "CreatedAt": "2024-01-05",
+      "Owner": "Phuong"
+    }
+  ],
+  "Projects": [
+    {
+      "ProjectID": "PRJ-2024-01",
+      "CustomerID": "CUST-001",
+      "Name": "Triển khai ERP",
+      "Description": "Tích hợp ERP và CRM",
+      "StartDate": "2024-02-01",
+      "EndDate": "2024-07-30",
+      "Budget": 1500000000,
+      "Status": "Planning",
+      "ProjectManager": "Phuong"
+    }
+  ],
+  "Deliverables": [
+    {
+      "DeliverableID": "DL-01",
+      "ProjectID": "PRJ-2024-01",
+      "Name": "Tài liệu SOW",
+      "Type": "Document",
+      "Owner": "Phuong",
+      "DueDate": "2024-02-15",
+      "Status": "Draft",
+      "AcceptanceCriteria": "Phê duyệt bởi khách hàng",
+      "Notes": "Gửi phiên bản 1"
+    }
+  ],
+  "PaymentRequests": [
+    {
+      "RequestID": "PAY-001",
+      "ProjectID": "PRJ-2024-01",
+      "Amount": 300000000,
+      "Currency": "VND",
+      "DueDate": "2024-02-28",
+      "Status": "Pending",
+      "InvoiceNumber": "INV-2024-001",
+      "SubmittedBy": "Phuong",
+      "ApprovedBy": ""
+    }
+  ],
+  "Logs": [
+    {
+      "LogID": "LOG-001",
+      "EntityType": "Customer",
+      "EntityID": "CUST-001",
+      "Action": "Created",
+      "User": "Phuong",
+      "Timestamp": "2024-01-05",
+      "Details": "Tạo khách hàng mới"
+    }
+  ]
+}

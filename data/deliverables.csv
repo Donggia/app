@@ -1,0 +1,3 @@
+DeliverableID,ProjectID,Name,Type,Owner,DueDate,Status,AcceptanceCriteria,Notes
+DL-01,PRJ-2024-01,Tài liệu SOW,Document,Phuong,2024-02-15,Draft,Phê duyệt bởi khách hàng,Gửi phiên bản 1
+DL-02,PRJ-2024-01,Môi trường UAT,Environment,Long,2024-04-01,Pending,UAT ổn định 2 tuần,
