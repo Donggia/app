@@ -1,0 +1,3 @@
+RequestID,ProjectID,Amount,Currency,DueDate,Status,InvoiceNumber,SubmittedBy,ApprovedBy
+PAY-001,PRJ-2024-01,300000000,VND,2024-02-28,Pending,INV-2024-001,Phuong,
+PAY-002,PRJ-2024-02,150000000,VND,2024-04-10,Draft,INV-2024-002,Long,

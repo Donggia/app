@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Enterprise Workspace WebApp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Enterprise Workspace</h1>
+    <p>Dashboard hợp nhất cho Customers, Projects, Deliverables, Payment Requests.</p>
+  </header>
+  <div class="container">
+    <div class="grid">
+      <div class="card">
+        <div class="section-title">
+          <h3>Customers</h3>
+          <span class="badge" id="customer-count">0</span>
+        </div>
+        <table class="table" id="customers-table"></table>
+      </div>
+      <div class="card">
+        <div class="section-title">
+          <h3>Projects</h3>
+          <span class="badge" id="project-count">0</span>
+        </div>
+        <table class="table" id="projects-table"></table>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">
+        <h3>Payment Requests</h3>
+        <button class="btn" onclick="openPaymentModal()">Tạo đề nghị</button>
+      </div>
+      <table class="table" id="payments-table"></table>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="section-title">
+          <h3>AI Panel</h3>
+          <button class="btn secondary" onclick="generateScope()">Gợi ý SOW</button>
+        </div>
+        <textarea class="textarea" id="ai-input" rows="3" placeholder="Nhập mục tiêu dự án..."></textarea>
+        <div class="card" id="ai-output" style="margin-top:12px; background:#f9fafb;"></div>
+      </div>
+      <div class="card">
+        <div class="section-title">
+          <h3>Design System</h3>
+          <a class="btn secondary" href="../docs/STYLEGUIDE.md" target="_blank">Xem Style Guide</a>
+        </div>
+        <p class="muted">Mẫu UI kit và icon set dùng cho toàn bộ ứng dụng.</p>
+        <div class="icon-grid" id="icon-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="payment-modal">
+    <div class="modal-content">
+      <h3>Tạo đề nghị thanh toán</h3>
+      <label class="label" for="projectId">Mã dự án</label>
+      <input class="input" id="projectId" placeholder="PRJ-2024-01">
+      <label class="label" for="amount">Giá trị</label>
+      <input class="input" id="amount" type="number" placeholder="300000000">
+      <label class="label" for="currency">Tiền tệ</label>
+      <select class="select" id="currency">
+        <option value="VND">VND</option>
+        <option value="USD">USD</option>
+      </select>
+      <label class="label" for="dueDate">Ngày đến hạn</label>
+      <input class="input" id="dueDate" type="date">
+      <label class="label" for="submittedBy">Người gửi</label>
+      <input class="input" id="submittedBy" placeholder="email@domain.com">
+      <div class="flex" style="margin-top:12px; justify-content:flex-end;">
+        <button class="btn secondary" onclick="closePaymentModal()">Hủy</button>
+        <button class="btn" onclick="submitPayment()">Gửi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
