@@ -9,6 +9,7 @@ Bộ giải pháp end-to-end gồm Apps Script, WebApp, UI Kit, template Docs v�
 - **Data** (`data/`): CSV/JSON mẫu cho Customers, Projects, Deliverables, PaymentRequests, Logs.
 - **Style Guide** (`docs/STYLEGUIDE.md`): UI kit, icon set (20 SVG), quy tắc brand và accessibility.
 - **DevOps** (`.github/workflows/ci.yml`, `docs/DEPLOYMENT.md`): CI lint + test, hướng dẫn triển khai, backup, rollback.
+- **Hướng dẫn từng bước** (`docs/HUONGDAN_TUNG_BUOC.md`): Quy trình chi tiết bằng tiếng Việt để khởi động từ con số 0.
 
 ## Chạy thử local
 ```bash
